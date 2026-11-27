@@ -1,0 +1,8 @@
+{"seq":1,"observed":0,"kind":"instrument","payload":{"symbol":"PX","multiplier":1,"maintenance":800,"high_from":6,"high_rate":1200,"recover":200}}
+{"seq":2,"observed":0,"kind":"account","payload":{"account":"AC","cash":15000,"contracts":4,"symbol":"PX","opening":10000}}
+{"seq":3,"observed":0,"kind":"account","payload":{"account":"BC","cash":10000,"contracts":-4,"symbol":"PX","opening":10000}}
+{"seq":4,"observed":2,"kind":"mark","payload":{"symbol":"PX","price":10000,"until":25}}
+{"seq":5,"observed":4,"kind":"funding","payload":{"symbol":"PX","cut":10,"revision":1,"ref":10100,"bps":100}}
+{"seq":6,"observed":11,"kind":"post","payload":{"symbol":"PX","cut":10}}
+{"seq":7,"observed":12,"kind":"transfer","payload":{"id":"a-1","account":"AC","value":2000,"verified":true}}
+{"seq":8,"observed":15,"kind":"clock","payload":{"at":15}}

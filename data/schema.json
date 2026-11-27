@@ -1,0 +1,68 @@
+{
+  "instrument": {
+    "symbol": "s",
+    "multiplier": "i",
+    "maintenance": "i",
+    "high_from": "i",
+    "high_rate": "i",
+    "recover": "i"
+  },
+  "account": {
+    "account": "s",
+    "cash": "i",
+    "contracts": "i",
+    "symbol": "s",
+    "opening": "i"
+  },
+  "mark": {
+    "symbol": "s",
+    "price": "i",
+    "until": "i"
+  },
+  "funding": {
+    "symbol": "s",
+    "cut": "i",
+    "revision": "i",
+    "ref": "i",
+    "bps": "i"
+  },
+  "post": {
+    "symbol": "s",
+    "cut": "i"
+  },
+  "order": {
+    "id": "s",
+    "account": "s",
+    "symbol": "s",
+    "delta": "i",
+    "mode": "s"
+  },
+  "fill": {
+    "trade": "s",
+    "order": "s",
+    "sequence": "i",
+    "executed": "i",
+    "delta": "i",
+    "price": "i",
+    "fee": "i"
+  },
+  "terminal": {
+    "order": "s",
+    "filled": "i"
+  },
+  "transfer": {
+    "id": "s",
+    "account": "s",
+    "value": "i",
+    "verified": "b"
+  },
+  "clock": {
+    "at": "i"
+  },
+  "risk_sent": {
+    "id": "s",
+    "account": "s",
+    "symbol": "s",
+    "delta": "i"
+  }
+}
